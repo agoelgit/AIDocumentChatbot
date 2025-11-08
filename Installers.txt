@@ -1,0 +1,25 @@
+pip install langchain openai pinecone-client tiktoken
+# Use a .env file
+pip install python-dotenv
+pip install langchain-openai
+pip install --upgrade langchain
+pip install langchain-community
+pip install --upgrade langchain
+pip install fastapi uvicorn
+
+pip install --upgrade pip
+pip install --upgrade langchain langchain-community langchain-text-splitters langchain-openai langchain-pinecone pinecone-client python-dotenv pypdf
+
+// Run the fastAPI
+uvicorn app:app --reload
+
+// To run all the dependencies
+pip install -r requirements.txt
+
+pip install -qU langchain-pinecone==0.1.2 langchain-openai==0.1.23 langchain==0.2.15
+
+pip install langchain-pinecone==0.1.2
+
+// To create vistual environment
+python -m venv .venv
+.venv\Scripts\activate
